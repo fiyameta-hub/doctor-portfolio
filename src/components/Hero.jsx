@@ -15,9 +15,7 @@ const Hero = () => {
 
           {/* Text Content */}
           <div className="flex-1 w-full text-center lg:text-left">
-            <div className="inline-block px-4 py-1.5 rounded-full bg-medical-100 text-medical-700 font-semibold text-sm mb-6 shadow-sm border border-medical-200">
-              Welcome to the Clinic
-            </div>
+            
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-800 leading-tight mb-6">
               Expert Medical Care by <br className="hidden md:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-medical-600 to-medical-400">

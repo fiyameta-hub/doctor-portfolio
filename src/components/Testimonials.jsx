@@ -4,7 +4,7 @@ import { Star, Quote } from 'lucide-react';
 const Testimonials = () => {
   const reviews = [
     {
-      name: "Abebe Bekele",
+      name: "Flem Birhanu",
       role: "Patient",
       content: "Dr. Sintayehu is incredibly thorough and takes the time to listen. I never felt rushed during my appointments. His treatment plan significantly improved my chronic condition.",
       rating: 5
@@ -16,7 +16,7 @@ const Testimonials = () => {
       rating: 5
     },
     {
-      name: "Dawit Mekonnen",
+      name: "Birhanu Bussa",
       role: "Patient Family",
       content: "He treated my elderly father with utmost respect and patience. The prescribed medications and lifestyle changes worked wonders. We are deeply grateful to his remarkable care.",
       rating: 5
